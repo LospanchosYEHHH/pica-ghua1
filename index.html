@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pica ghua  Restaurante</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff8f2;
+      --accent:#b23a48;
+      --muted:#6b6b6b;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.7);
+      --radius:14px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #fff);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff7b6b);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;box-shadow:0 6px 18px rgba(178,58,72,0.18)}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a.cta{background:var(--accent);color:#fff;padding:8px 14px;border-radius:10px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:14px 0;padding:28px;border-radius:18px;background-image:linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));box-shadow:0 8px 30px rgba(20,20,20,0.06)}
+    .hero-left h1{font-size:40px;margin:0 0 12px;color:#2b2b2b}
+    .hero-left p{margin:0 0 18px;color:var(--muted)}
+    .hero .phone{display:inline-block;background:var(--card);padding:10px 16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);font-weight:700}
+    .hero-right{border-radius:12px;overflow:hidden;background:url('https://images.unsplash.com/photo-1541542684-8b2f4b5e173e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4c3a9f2e0f2f7a4a2f3a4d6f1d5a1e7f') center/cover no-repeat;height:320px;position:relative}
+    .hero-right::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.25))}
+
+    /* Sections */
+    section{margin:26px 0}
+    h2{margin:0 0 12px;color:#2b2b2b}
+    p.lead{color:var(--muted);margin:0 0 8px}
+
+    /* Menu cards */
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 24px rgba(50,50,50,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h3{margin:12px 0 6px;font-size:18px}
+    .price{margin-left:auto;font-weight:800;color:var(--accent)}
+    .menu-item{display:flex;align-items:center;gap:12px}
+    .menu-desc{color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+    .gallery img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+
+    /* Reservation form */
+    .reservation{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--glass);padding:18px;border-radius:12px}
+    .reservation input,.reservation select,.reservation textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border:none;cursor:pointer}
+
+    /* Contact */
+    .contact{display:flex;justify-content:space-between;gap:18px}
+    .contact .info{flex:1}
+    .map{flex:1}
+
+    footer{border-top:1px solid #f0e6e6;padding:20px 0;margin-top:18px;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr}
+      .menu-grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:1fr}
+      .reservation{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:flex-start}
+      nav{margin-top:10px}
+      .menu-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PG</div>
+        <div>
+          <div style="font-weight:800">Pica Ghua</div>
+          <div style="font-size:13px;color:var(--muted)">Cocina de los autores Angel y Ariel </div>
+        </div>
+      </div>
+      <nav>
+        <a href="menu.html">Menu</a>
+        <a href="Reservar Mesa.html">Reservas</a>
+        <a href="Contacto.html">Contacto</a>
+        <a class="cta" href="#reservas">Reservar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Comida con sabores unicos y especiales </h1>
+          <p class="lead">Pica pollo y pasta mas con ingrendientes hecho con mucho amor y cariño, con especial de la casa </p>
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="phone">Tel: +1 (829) 899 6565 </div>
+            <div style="color:var(--muted);font-weight:700">Abierto: Marte-Domingo 12:00 - 23:00</div>
+          </div>
+        </div>
+         <img src="https://i.pinimg.com/originals/48/93/5f/48935f899a45b3adcb0be021a14a8fef.jpg" alt="entrada" width="425" height="400">
+        
+      </section>
+
+      <section id="menu">
+        <h2>Nuestro Menu</h2>
+        <p class="lead">Platos seleccionados por nuestro chef. Precios Accesibles.</p>
+        <div class="menu-grid">
+          <article class="card">
+            <img src="https://goodhealthyrecipe.com/wp-content/uploads/2020/03/Como-hacer-pica-pollo-dominicano.jpg" alt="Plato principal">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Pica Pollo</h3>
+                <div class="menu-desc">Pollo, lechuga, ketchup, y papa</div>
+              </div>
+              <div class="price">RD$ 350</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.TndMRtbVUHevYzV4SbT5jAHaEN?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Ensalada">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Ensalada Tropical</h3>
+                <div class="menu-desc">Mix de hojas, aguacate, cebolla, tomate, carne, piña y limon.</div>
+              </div>
+              <div class="price">RD$ 320</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://th.bing.com/th/id/OIP.e8oDLu7z6w7Nl9D2yYokKQHaEK?w=299&h=180&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Postre">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Flan de Coco</h3>
+                <div class="menu-desc">Receta casera con coco fresco y caramelo lento.</div>
+              </div>
+              <div class="price">RD$ 180</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://th.bing.com/th/id/OIP.ZRa0OngVJwJ__qoTahxK_QHaEW?w=261&h=185&c=7&r=0&o=7&dpr=1.1&pid=1.7&rm=3" alt="Entrada">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Ceviche del Chef</h3>
+                <div class="menu-desc">Pescado marinado con catricos y toques de ajo.</div>
+              </div>
+              <div class="price">RD$ 420</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://dyj6gt4964deb.cloudfront.net/images/b44d0aa7-53a3-41ac-b858-1cff970799de.jpeg" alt="Pasta">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Yaroa Dominicana</h3>
+                <div class="menu-desc">Papas, queso, ketchup, mayonesa y pollo .</div>
+              </div>
+              <div class="price">RD$ 360</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://www.saborusa.com/wp-content/uploads/2021/04/Celebra-con-nosotros-el-dia-internacional-de-la-hamburguesa_3.png" alt="Bebida">
+            <div style="display:flex;align-items:center;margin-top:10px">
+              <div style="flex:1">
+                <h3>Hamburguesa</h3>
+                <div class="menu-desc">carne de res, queso, cebolla, lechuga, y tomate </div>
+              </div>
+              <div class="price">RD$ 220</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Galeria</h2>
+        <div class="gallery">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.bPONn1q3o1H1RrKC32x3oQHaE9?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Interior restaurante">
+          <div style="display:grid;grid-auto-rows:1fr;gap:12px">
+            <img src="https://www.winterhalter.com/fileadmin/_processed_/2/f/csm_Como_equipar_tu_cocina_profesional_65b360df54.jpg" alt="Plato 1">
+            <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=example" alt="Plato 2">
+          </div>
+        </div>
+      </section>
+
+      
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div> <strong>Pica Ghua</strong>  Todos los derechos reservados</div>
+        <div style="color:var(--muted)">Siguenos en redes, Instagram y Facebook</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
