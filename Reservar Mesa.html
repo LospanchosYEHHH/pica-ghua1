@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservas | Pica Ghua</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="container">
+   <header>
+      <div class="brand">
+        <div class="logo">PG</div>
+        <div>
+          <div style="font-weight:800">Pica Ghua</div>
+          <div style="font-size:13px;color:var(--muted)">Cocina de los autores Angel y Ariel </div>
+        </div>
+      </div>
+      <nav>
+       <a href="index.html">Inicio</a>
+        <a href="menu.html">Menu</a>
+        <a href="Reservar Mesa.html">Reservas</a>
+        <a href="Contacto.html">Contacto</a>
+        <a class="cta" href="#reservas">Reservar</a>
+      </nav>
+    </header>
+
+  <style>
+ :root{
+      --bg:#fff8f2;
+      --accent:#b23a48;
+      --muted:#6b6b6b;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.7);
+      --radius:14px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #fff);
+      color:#222;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff7b6b);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;box-shadow:0 6px 18px rgba(178,58,72,0.18)}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a.cta{background:var(--accent);color:#fff;padding:8px 14px;border-radius:10px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:14px 0;padding:28px;border-radius:18px;background-image:linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));box-shadow:0 8px 30px rgba(20,20,20,0.06)}
+    .hero-left h1{font-size:40px;margin:0 0 12px;color:#2b2b2b}
+    .hero-left p{margin:0 0 18px;color:var(--muted)}
+    .hero .phone{display:inline-block;background:var(--card);padding:10px 16px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06);font-weight:700}
+    .hero-right{border-radius:12px;overflow:hidden;background:url('https://images.unsplash.com/photo-1541542684-8b2f4b5e173e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=4c3a9f2e0f2f7a4a2f3a4d6f1d5a1e7f') center/cover no-repeat;height:320px;position:relative}
+    .hero-right::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.25))}
+
+    /* Sections */
+    section{margin:26px 0}
+    h2{margin:0 0 12px;color:#2b2b2b}
+    p.lead{color:var(--muted);margin:0 0 8px}
+
+    /* Menu cards */
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 24px rgba(50,50,50,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h3{margin:12px 0 6px;font-size:18px}
+    .price{margin-left:auto;font-weight:800;color:var(--accent)}
+    .menu-item{display:flex;align-items:center;gap:12px}
+    .menu-desc{color:var(--muted);font-size:14px}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+    .gallery img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+
+    /* Reservation form */
+    .reservation{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--glass);padding:18px;border-radius:12px}
+    .reservation input,.reservation select,.reservation textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border:none;cursor:pointer}
+
+    /* Contact */
+    .contact{display:flex;justify-content:space-between;gap:18px}
+    .contact .info{flex:1}
+    .map{flex:1}
+
+    footer{border-top:1px solid #f0e6e6;padding:20px 0;margin-top:18px;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr}
+      .menu-grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:1fr}
+      .reservation{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:flex-start}
+      nav{margin-top:10px}
+      .menu-grid{grid-template-columns:1fr}
+    }
+
+
+    </style>
+    <main>
+      <section id="reservas">
+        <h2>Reservar Mesa</h2>
+        <p class="lead">Reserva rápida y confirma tu mesa en minutos.</p>
+        <form class="reservation" onsubmit="event.preventDefault();alert('¡Gracias! Hemos recibido tu solicitud de reserva.')">
+          <input type="text" placeholder="Nombre completo" required>
+          <input type="tel" placeholder="Teléfono" required>
+          <input type="date" required>
+          <select required>
+            <option value="">Hora</option>
+            <option>12:00</option>
+            <option>13:30</option>
+            <option>15:00</option>
+            <option>19:00</option>
+            <option>21:00</option>
+          </select>
+          <input type="number" min="1" max="20" placeholder="Personas" required>
+          <textarea placeholder="Notas (alergias, celebración, pedidos)" rows="3"></textarea>
+          <div style="grid-column:1/-1;text-align:right">
+            <button class="btn" type="submit">Enviar reserva</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div><strong>Pica Ghua</strong> Todos los derechos reservados</div>
+        <div style="color:var(--muted)">Síguenos en redes: Instagram y Facebook</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
+
